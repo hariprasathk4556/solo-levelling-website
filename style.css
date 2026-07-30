@@ -1,0 +1,1020 @@
+/* ==========================================
+        GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+        CSS VARIABLES
+========================================== */
+
+:root{
+
+    --primary:#6a0dad;
+    --secondary:#8a2be2;
+    --accent:#00e5ff;
+    --dark:#0d0d0d;
+    --light:#ffffff;
+    --background:#111111;
+    --card:#1b1b1b;
+    --gray:#bdbdbd;
+
+    --shadow:0 10px 25px rgba(43, 150, 226, 0.35);
+
+}
+
+/* ==========================================
+        RESET
+========================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--background);
+    color:var(--light);
+    line-height:1.7;
+
+}
+
+/* ==========================================
+        IMAGES
+========================================== */
+
+img{
+
+    max-width:100%;
+    display:block;
+    transition:.5s;
+
+}
+
+img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================================
+        LINKS
+========================================== */
+
+a{
+
+    text-decoration:none;
+    color:white;
+
+}
+
+/* ==========================================
+        LIST
+========================================== */
+
+ul,
+ol{
+
+    padding-left:30px;
+
+}
+
+/* ==========================================
+        HEADER
+========================================== */
+
+header{
+
+    background:linear-gradient(135deg,#090909,#1b0033,#3d0066);
+    text-align:center;
+    padding:80px 20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+header h1{
+
+    font-size:3.5rem;
+    color:#ffffff;
+    text-shadow:0 0 20px #8a2be2;
+
+}
+
+header p{
+
+    margin-top:15px;
+    color:#dddddd;
+    font-size:1.2rem;
+
+}
+
+/* ==========================================
+        NAVIGATION
+========================================== */
+
+nav{
+
+    background:#000;
+    position:sticky;
+    top:0;
+    z-index:999;
+
+}
+
+nav ul{
+
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    list-style:none;
+
+}
+
+nav ul li{
+
+    margin:15px;
+
+}
+
+nav ul li a{
+
+    color:white;
+    font-weight:600;
+    transition:.4s;
+
+}
+
+nav ul li a:hover{
+
+    color:var(--accent);
+    text-shadow:0 0 10px var(--accent);
+
+}
+
+/* ==========================================
+        MAIN
+========================================== */
+
+main{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+}
+
+/* ==========================================
+        SECTION
+========================================== */
+
+section{
+
+    margin:70px 0;
+
+}
+
+section h2{
+
+    color:var(--secondary);
+    font-size:2.3rem;
+    margin-bottom:20px;
+    text-shadow:0 0 8px var(--secondary);
+
+}
+
+section p{
+
+    margin-bottom:15px;
+    color:#dddddd;
+
+}
+
+/* ==========================================
+        HERO
+========================================== */
+
+#hero{
+
+    text-align:center;
+
+}
+
+#hero figure{
+
+    margin-bottom:30px;
+
+}
+
+#hero img{
+
+    border-radius:20px;
+    box-shadow:0 0 30px rgba(138,43,226,.5);
+
+}
+
+#hero figcaption{
+
+    margin-top:15px;
+    color:var(--accent);
+    font-weight:bold;
+
+}
+
+#hero h2{
+
+    font-size:2.8rem;
+    color:white;
+
+}
+
+#hero button{
+
+    padding:14px 35px;
+    margin:15px;
+    border:none;
+    border-radius:12px;
+
+    background:var(--secondary);
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    font-size:16px;
+
+}
+
+#hero button:hover{
+
+    background:var(--accent);
+
+    color:black;
+
+    transform:translateY(-6px);
+
+    box-shadow:0 0 20px var(--accent);
+
+}
+
+hr{
+
+    border:none;
+
+    height:2px;
+
+    background:#333;
+
+    margin:60px 0;
+
+}
+/* ==========================================
+        ABOUT SECTION
+========================================== */
+
+#about article{
+
+    background:var(--card);
+    margin:30px 0;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+    transition:.4s;
+
+}
+
+#about article:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 25px rgba(138,43,226,.7);
+
+}
+
+#about h3{
+
+    color:var(--accent);
+    margin-bottom:15px;
+
+}
+
+#about p{
+
+    color:#dddddd;
+
+}
+
+blockquote{
+
+    border-left:5px solid var(--secondary);
+    padding-left:20px;
+    font-size:22px;
+    color:white;
+    font-style:italic;
+    margin:20px 0;
+
+}
+
+cite{
+
+    color:var(--accent);
+
+}
+
+/* ==========================================
+        DUNGEON INFORMATION
+========================================== */
+
+#dungeon-info{
+
+    background:var(--card);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+
+}
+
+#dungeon-info dl{
+
+    display:grid;
+    grid-template-columns:220px auto;
+    row-gap:20px;
+
+}
+
+#dungeon-info dt{
+
+    color:var(--accent);
+    font-weight:bold;
+
+}
+
+#dungeon-info dd{
+
+    color:#dddddd;
+
+}
+
+/* ==========================================
+        OBJECTIVES
+========================================== */
+
+#objectives{
+
+    background:var(--card);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+
+}
+
+#objectives ol li{
+
+    margin:15px 0;
+    color:white;
+    transition:.3s;
+
+}
+
+#objectives ol li:hover{
+
+    color:var(--accent);
+    transform:translateX(10px);
+
+}
+
+/* ==========================================
+        MESSAGE
+========================================== */
+
+aside{
+
+    background:#1d1d1d;
+    border-left:6px solid var(--secondary);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+
+}
+
+aside h2{
+
+    color:var(--accent);
+
+}
+
+mark{
+
+    background:var(--secondary);
+    color:white;
+    padding:5px 10px;
+    border-radius:5px;
+
+}
+
+/* ==========================================
+        SHADOW ARMY
+========================================== */
+
+#army{
+
+    text-align:center;
+
+}
+
+#army article{
+
+    display:inline-block;
+    width:260px;
+    margin:20px;
+    padding:20px;
+    background:var(--card);
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    transition:.4s;
+    vertical-align:top;
+
+}
+
+#army article:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 25px rgba(138,43,226,.9);
+
+}
+
+#army img{
+
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    margin:auto;
+    border:4px solid var(--secondary);
+
+}
+
+#army figcaption{
+
+    margin-top:15px;
+    color:var(--accent);
+    font-weight:bold;
+
+}
+
+#army h3{
+
+    margin:15px 0;
+    color:white;
+
+}
+
+/* ==========================================
+        HUNTERS
+========================================== */
+
+#hunters{
+
+    background:var(--card);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+
+}
+
+#hunters ul{
+
+    columns:2;
+
+}
+
+#hunters li{
+
+    margin:15px 0;
+    color:white;
+    transition:.3s;
+
+}
+
+#hunters li:hover{
+
+    color:var(--accent);
+    transform:translateX(10px);
+
+}
+/* ==========================================
+        DUNGEON MISSIONS
+========================================== */
+
+#missions{
+
+    text-align:center;
+
+}
+
+#missions table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:30px;
+    background:var(--card);
+    box-shadow:var(--shadow);
+
+}
+
+#missions caption{
+
+    font-size:26px;
+    color:var(--accent);
+    margin-bottom:20px;
+    font-weight:bold;
+
+}
+
+#missions th{
+
+    background:var(--secondary);
+    color:white;
+    padding:15px;
+
+}
+
+#missions td{
+
+    padding:15px;
+    color:white;
+    border:1px solid #333;
+
+}
+
+#missions tr:nth-child(even){
+
+    background:#242424;
+
+}
+
+#missions tr:hover{
+
+    background:#3d0066;
+    transition:.3s;
+
+}
+
+/* ==========================================
+        HUNTER STATISTICS
+========================================== */
+
+progress{
+
+    width:100%;
+    height:25px;
+    margin:15px 0;
+
+}
+
+progress::-webkit-progress-bar{
+
+    background:#333;
+    border-radius:20px;
+
+}
+
+progress::-webkit-progress-value{
+
+    background:linear-gradient(to right,#6a0dad,#00e5ff);
+    border-radius:20px;
+
+}
+
+/* ==========================================
+        SHADOW POWER
+========================================== */
+
+meter{
+
+    width:100%;
+    height:30px;
+    margin-top:20px;
+
+}
+
+/* ==========================================
+        GALLERY
+========================================== */
+
+#gallery{
+
+    text-align:center;
+
+}
+
+#gallery figure{
+
+    display:inline-block;
+    width:260px;
+    margin:20px;
+    padding:15px;
+    background:var(--card);
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    transition:.4s;
+    vertical-align:top;
+
+}
+
+#gallery figure:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 25px var(--secondary);
+
+}
+
+#gallery img{
+
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+
+}
+
+#gallery figcaption{
+
+    margin-top:15px;
+    color:var(--accent);
+    font-weight:bold;
+
+}
+
+/* ==========================================
+        AUDIO
+========================================== */
+
+audio{
+
+    width:100%;
+    margin-top:20px;
+    border-radius:10px;
+
+}
+
+/* ==========================================
+        VIDEO
+========================================== */
+
+video{
+
+    width:100%;
+    max-width:900px;
+    border-radius:20px;
+    display:block;
+    margin:auto;
+    box-shadow:0 0 30px rgba(138,43,226,.6);
+
+}
+
+video:hover{
+
+    box-shadow:0 0 40px var(--accent);
+
+}
+/* ==========================================
+        HUNTER REGISTRATION FORM
+========================================== */
+
+#register{
+
+    background:var(--card);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+
+}
+
+form{
+
+    width:100%;
+
+}
+
+fieldset{
+
+    border:2px solid var(--secondary);
+    padding:25px;
+    border-radius:15px;
+
+}
+
+legend{
+
+    color:var(--accent);
+    font-size:24px;
+    font-weight:bold;
+    padding:0 10px;
+
+}
+
+label{
+
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+    font-weight:600;
+
+}
+
+input,
+select,
+textarea{
+
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#2b2b2b;
+    color:white;
+    font-size:16px;
+    margin-bottom:20px;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    outline:none;
+    border:2px solid var(--accent);
+    box-shadow:0 0 15px var(--accent);
+
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+
+    width:auto;
+    margin-right:10px;
+
+}
+
+button{
+
+    padding:14px 30px;
+    background:var(--secondary);
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.4s;
+    font-size:16px;
+    font-weight:bold;
+
+}
+
+button:hover{
+
+    background:var(--accent);
+    color:black;
+    transform:translateY(-5px);
+
+}
+
+/* ==========================================
+        FAQ
+========================================== */
+
+#faq details{
+
+    background:var(--card);
+    margin:20px 0;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+
+}
+
+#faq summary{
+
+    cursor:pointer;
+    font-size:18px;
+    color:var(--accent);
+    font-weight:bold;
+
+}
+
+#faq p{
+
+    margin-top:15px;
+    color:#dddddd;
+
+}
+
+/* ==========================================
+        CONTACT
+========================================== */
+
+#contact{
+
+    background:var(--card);
+    padding:35px;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+
+}
+
+address{
+
+    font-style:normal;
+    line-height:2;
+    color:#dddddd;
+
+}
+
+/* ==========================================
+        FOOTER
+========================================== */
+
+footer{
+
+    background:#000;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:60px;
+    border-top:3px solid var(--secondary);
+
+}
+
+footer h2{
+
+    color:var(--accent);
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    color:#cccccc;
+    margin:10px 0;
+
+}
+
+/* ==========================================
+        SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--secondary);
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--accent);
+
+}
+
+/* ==========================================
+        RESPONSIVE DESIGN
+========================================== */
+
+@media(max-width:992px){
+
+    #army article,
+    #gallery figure{
+
+        width:45%;
+
+    }
+
+    #hunters ul{
+
+        columns:1;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    header h1{
+
+        font-size:2.5rem;
+
+    }
+
+    nav ul{
+
+        flex-direction:column;
+
+    }
+
+    nav ul li{
+
+        margin:10px 0;
+
+    }
+
+    #army article,
+    #gallery figure{
+
+        width:90%;
+
+    }
+
+    #dungeon-info dl{
+
+        grid-template-columns:1fr;
+
+    }
+
+    table{
+
+        font-size:14px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    body{
+
+        font-size:15px;
+
+    }
+
+    section h2{
+
+        font-size:1.7rem;
+
+    }
+
+    button{
+
+        width:100%;
+
+    }
+
+}
+
+/* ==========================================
+        ANIMATIONS
+========================================== */
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:0 0 5px var(--secondary);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 25px var(--accent);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 5px var(--secondary);
+
+    }
+
+}
+
+#hero img,
+#gallery img,
+#army img{
+
+    animation:glow 3s infinite;
+
+}
